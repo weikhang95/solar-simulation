@@ -4,6 +4,9 @@ const ComponentsPlugin = require('unplugin-vue-components/webpack')
 module.exports = defineConfig({
   publicPath: './',
   transpileDependencies: true,
+  devServer: {
+    port: 7070
+  },
   configureWebpack: {
     plugins: [
       ComponentsPlugin({

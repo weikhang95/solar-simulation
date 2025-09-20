@@ -1,0 +1,1 @@
+Before handing off work, run `yarn lint` (and `yarn build` if changes could break the bundle). Manually sanity-check the 3D view in the dev server when touching rendering or interaction code. Note any unrun checks in the summary.
